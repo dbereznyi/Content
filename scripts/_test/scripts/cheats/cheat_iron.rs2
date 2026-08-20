@@ -1,0 +1,10 @@
+[debugproc,uim]
+if (p_finduid(uid) = false) { return; }
+
+if (testbit(%iron_bits, ^nobank) = ^true) {
+    %iron_bits = clearbit(%iron_bits, ^nobank);
+    mes("Disabled Ultimate Iron Man mode.");
+} else {
+    %iron_bits = setbit(%iron_bits, ^nobank);
+    mes("Enabled Ultimate Iron Man mode.");
+}

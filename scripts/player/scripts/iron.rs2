@@ -1,0 +1,5 @@
+[proc,uim_str]()(string)
+return(text_gender("Ultimate Iron Man", "Ultimate Iron Woman"));
+
+[proc,uim_str_plural]()(string)
+return(text_gender("Ultimate Iron Men", "Ultimate Iron Women"));

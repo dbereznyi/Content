@@ -1,0 +1,6 @@
+[iron_bits]
+type=int
+scope=perm
+protect=yes
+transmit=yes
+clientcode=359
